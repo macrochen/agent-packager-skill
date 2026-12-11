@@ -1,3 +1,8 @@
+---
+name: agent-packager-skill
+description: Use when the user asks to package an agent, generate an agent packaging config, or prepare a release config (「打包智能体」「生成agent config」「准备发布配置」), or when the upstream pipeline (book classification → Instructions → Knowledge Base) is complete and the final publish config must be generated. Outputs 06-package-config.md targeting gemini (default) or chatgpt.
+---
+
 # Agent Packager Skill
 
 ## 触发条件
